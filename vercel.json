@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "public": true,
+  "routes": [
+    {
+      "src": "/tmapi_test_script/(.*)",
+      "dest": "/tmapi_test_script/$1"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/public/index.html"
+    }
+  ],
+  "builds": [
+    {
+      "src": "tmapi_test_script/*.php",
+      "use": "@vercel/php"
+    },
+    {
+      "src": "public/**",
+      "use": "@vercel/static"
+    }
+  ],
+  "functions": {
+    "tmapi_test_script/*.php": {
+      "runtime": "vercel-php@0.6.0"
+    }
+  }
+}
