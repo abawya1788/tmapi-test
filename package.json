@@ -1,0 +1,31 @@
+{
+  "name": "tmapi-test",
+  "version": "1.0.0",
+  "description": "TMAPI Test project with Vercel Speed Insights",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve public -p 3000",
+    "build": "echo 'Static site - no build required'",
+    "preview": "npx serve public",
+    "lint": "echo 'No linting configured'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abawya1788/tmapi-test.git"
+  },
+  "keywords": [
+    "vercel",
+    "speed-insights",
+    "performance",
+    "web-vitals"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/abawya1788/tmapi-test/issues"
+  },
+  "homepage": "https://github.com/abawya1788/tmapi-test#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
